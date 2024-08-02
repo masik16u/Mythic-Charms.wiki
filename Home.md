@@ -1,3 +1,5 @@
+THE INFO CAN BE OUTDATED, CHECK IN-GAME GUIDE FOR ACCURATE INFO
+
 ![Feathered Grace](https://imgur.com/h45vDrd.png)
 
 Grants the wearer a slow falling effect after 0.5s of fall and ends after 2s(enough time to fall from ~20 blocks safely). Effect won't apply while sneaking.
